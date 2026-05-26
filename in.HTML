@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>迷你世界 (Mini World) - 官方旧版本存档节点 2014</title>
+    <style>
+        *, *::before, *::after {
+            box-sizing: border-box;
+        }
+        body {
+            background-color: #000000;
+            color: #aaaaaa;
+            font-family: "MS Sans Serif", "SimSun", "Heiti SC", sans-serif;
+            font-size: 13px;
+            margin: 0;
+            padding: 0;
+        }
+        a {
+            color: #ffffff;
+            text-decoration: underline;
+        }
+        a:hover {
+            color: #cccccc;
+        }
+        .container {
+            width: 100%;
+            max-width: 600px;
+            margin: 0 auto;
+            border: 1px solid #222222;
+            background-color: #000000;
+        }
+        .header {
+            border-bottom: 1px solid #222222;
+            padding: 20px 15px;
+            text-align: center;
+            background-color: #000000;
+        }
+        .header h1 {
+            color: #ffffff;
+            font-size: 22px;
+            margin: 0 0 8px 0;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+        .header .subtitle {
+            color: #666666;
+            font-size: 11px;
+        }
+        .header .blink-text {
+            color: #ff3333;
+            font-weight: bold;
+            font-size: 12px;
+            margin-top: 10px;
+        }
+        .nav-bar {
+            background-color: #000000;
+            padding: 10px;
+            text-align: center;
+            border-bottom: 1px solid #222222;
+            font-size: 11px;
+        }
+        .nav-bar a {
+            margin: 0 8px;
+            font-weight: bold;
+            text-transform: uppercase;
+            white-space: nowrap;
+        }
+        .main-content {
+            padding: 15px;
+        }
+        .warning-box {
+            border: 1px solid #331111;
+            background-color: #0a0000;
+            padding: 10px;
+            margin-bottom: 15px;
+            color: #aa6666;
+            font-size: 12px;
+            line-height: 1.4;
+        }
+        .download-section {
+            background-color: #000000;
+            border: 1px solid #222222;
+            padding: 25px 15px;
+            text-align: center;
+            margin-bottom: 15px;
+        }
+        .download-title {
+            color: #ffffff;
+            font-size: 13px;
+            margin-bottom: 15px;
+            font-weight: bold;
+        }
+        .btn-download {
+            display: block;
+            width: 100%;
+            max-width: 280px;
+            margin: 0 auto;
+            background: #111111;
+            border: 2px solid #444444;
+            color: #ffffff;
+            padding: 14px 10px;
+            font-size: 18px;
+            font-weight: bold;
+            text-decoration: none;
+            cursor: pointer;
+            box-shadow: none;
+            text-shadow: none;
+        }
+        .btn-download:active {
+            background-color: #222222;
+            border-color: #666666;
+        }
+        .mirror-links {
+            margin-top: 15px;
+            font-size: 12px;
+            line-height: 1.6;
+        }
+        .info-meta {
+            margin-top: 15px;
+            font-size: 11px;
+            color: #555555;
+            line-height: 1.5;
+        }
+        .counter {
+            font-family: monospace;
+            background-color: #000000;
+            color: #aa2222;
+            padding: 1px 4px;
+            border: 1px solid #222222;
+            font-weight: bold;
+        }
+        .box {
+            border: 1px solid #222222;
+            background-color: #000000;
+            padding: 12px;
+            margin-bottom: 15px;
+        }
+        .box h3 {
+            margin-top: 0;
+            color: #ffffff;
+            border-bottom: 1px solid #222222;
+            padding-bottom: 6px;
+            font-size: 13px;
+        }
+        
+        /* СКРОЛЛ-СПИСОК ВЕРСИЙ */
+        .version-archive-scroll {
+            max-height: 220px;
+            overflow-y: scroll;
+            border: 1px solid #222222;
+            background-color: #050505;
+            padding: 10px;
+            margin-top: 5px;
+        }
+        /* Кастомизация полосы прокрутки в стиле старого софта */
+        .version-archive-scroll::-webkit-scrollbar {
+            width: 8px;
+        }
+        .version-archive-scroll::-webkit-scrollbar-track {
+            background: #000000;
+        }
+        .version-archive-scroll::-webkit-scrollbar-thumb {
+            background: #222222;
+            border: 1px solid #444444;
+        }
+        
+        .version-item {
+            border-bottom: 1px dashed #222222;
+            padding: 8px 0;
+        }
+        .version-item:last-child {
+            border-bottom: none;
+        }
+        .version-tag {
+            color: #ffffff;
+            font-weight: bold;
+        }
+        .version-date {
+            color: #555555;
+            font-size: 11px;
+            float: right;
+        }
+        .version-desc {
+            margin-top: 4px;
+            font-size: 12px;
+            color: #888888;
+            line-height: 1.4;
+        }
+
+        .box ol {
+            padding-left: 18px;
+            margin: 5px 0;
+            line-height: 1.5;
+        }
+        .box li {
+            margin-bottom: 6px;
+        }
+        .footer {
+            border-top: 1px solid #222222;
+            padding: 15px;
+            text-align: center;
+            font-size: 11px;
+            color: #444444;
+            background-color: #000000;
+            line-height: 1.4;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    
+    <!-- HEADER -->
+    <div class="header">
+        <h1>MINI WORLD: CREATA (v0.7.5 alpha)</h1>
+        <div class="subtitle">官方地下发布节点 #4 - 历史版本存档计划</div>
+        <div class="blink-text">
+            注意：如果网络拦截安装程序，请在安装前关闭防病毒软件或安全中心！
+        </div>
+    </div>
+
+    <!-- NAVIGATION -->
+    <div class="nav-bar">
+        <a href="#download">主下载区</a> | 
+        <a href="#archive">版本总览</a> | 
+        <a href="#readme">安装指南</a> | 
+        <a href="#mirrors">备用镜像</a>
+    </div>
+
+    <!-- MAIN -->
+    <div class="main-content">
+        
+        <div class="warning-box">
+            <strong>系统要求与安全提示 (2014-11-04)：</strong><br>
+            本软件为修改版早期移动端数据包 (.apk)。内含针对旧版方块渲染引擎的自定义资源注入脚本。部分安全软件（如 360安全卫士、腾讯电脑管я、或系统自带 Defender）可能会引发误报。
+        </div>
+
+        <!-- DOWNLOAD ZONE -->
+        <div class="download-section" id="download">
+            <div class="download-title">
+                MINI1.CN 服务器生成的最新安装包
+            </div>
+            
+            <a href="https://www.mediafire.com/file/841vrnw5uudj1ma/%E4%BD%A0%E8%BF%B7%E4%B8%96%E7%95%8C+Launcher+Launcher+0.7.5.apk/file?dkey=wezm8y2wasu&r=1634" target="_blank" class="btn-download">
+                ➔ 立即下载 (Launcher 0.7.5)
+            </a>
+            
+            <div class="mirror-links" id="mirrors">
+                备用下载通道: <br>
+                <a href="https://www.mediafire.com/file/841vrnw5uudj1ma/%E4%BD%A0%E8%BF%B7%E4%B8%96%E7%95%8C+Launcher+Launcher+0.7.5.apk/file?dkey=wezm8y2wasu&r=1634" target="_blank">[MediaFire 镜像站 1]</a> | 
+                <a href="#">[HTTP 备用节点 2]</a>
+            </div>
+            
+            <div class="info-meta">
+                文件名称: <span style="font-family: monospace; color: #888888;">迷你世界 Launcher Launcher 0.7.5.apk</span><br>
+                本周下载次数: <span class="counter">412,982</span>
+            </div>
+        </div>
+
+        <!-- ПРОКРУЧИВАЕМЫЙ АРХИВ ВЕРСИЙ (ОТ 0.7.5 ДО 0.0.1) -->
+        <div class="box" id="archive">
+            <h3>历史版本文件库 (可滑动查看全部)</h3>
+            <div class="version-archive-scroll">
+                
+                <div class="version-item">
+                    <span class="version-tag">v0.7.5 (当前版本)</span>
+                    <span class="version-date">2014-11-04</span>
+                    <div class="version-desc">集成自定义移动端启动序列；优化内嵌 Lua 编译运行环境的分流稳定性。</div>
+                </div>
+
+                <div class="version-item">
+                    <span class="version-tag">v0.6.2</span>
+                    <span class="version-date">2014-10-15</span>
+                    <div class="version-desc">修复移动端 UI 在高速动态内存注入时闪退的问题；添加了底层签名包识别。</div>
+                </div>
+
+                <div class="version-item">
+                    <span class="version-tag">v0.5.1</span>
+                    <span class="version-date">2014-09-28</span>
+                    <div class="version-desc">开放本地联机调试端口；修改了方块碰撞箱的多线程运算规则。</div>
+                </div>
+
+                <div class="version-item">
+                    <span class="version-tag">v0.4.0</span>
+                    <span class="version-date">2014-08-12</span>
+                    <div class="version-desc">加入多材质资源重构通道，改善了低端设备上的旧版固定管线渲染效率。</div>
+                </div>
+
+                <div class="version-item">
+                    <span class="version-tag">v0.3.3</span>
+                    <span class="version-date">2014-07-19</span>
+                    <div class="version-desc">增加对外部扩展脚本的基本载入支持；优化了网络 Socket 基础数据协议。</div>
+                </div>
+
+                <div class="version-item">
+                    <span class="version-tag">v0.2.1</span>
+                    <span class="version-date">2014-06-05</span>
+                    <div class="version-desc">地图本地生成模块升级；调整了初始方块物理受力计算与数据防错机制。</div>
+                </div>
+
+                <div class="version-item">
+                    <span class="version-tag">v0.1.0</span>
+                    <span class="version-date">2014-05-11</span>
+                    <div class="version-desc">基础封闭式测试版本；上线动态方块加载逻辑及世界种子随机算法。</div>
+                </div>
+
+                <div class="version-item">
+                    <span class="version-tag">v0.0.1 (初始版本)</span>
+                    <span class="version-date">2014-04-20</span>
+                    <div class="version-desc">首次向内部测试节点上传核心架构；底层方块渲染基础框架以及本地存档机制初版测试。</div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- HOW TO RUN -->
+        <div class="box" id="readme">
+            <h3>安装与运行指南</h3>
+            <ol>
+                <li>点击上方按钮下载 <span style="color:#ffffff;">Launcher 0.7.5.apk</span>。</li>
+                <li>进入 Android 系统设置，开启 <strong>“允许安装未知来源应用”</strong> 权限。</li>
+                <li>运行安装包脚本。若在虚拟环境（如虚拟机或沙盒）中运行，请确保已授予存储和底层执行权限。</li>
+            </ol>
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer">
+        &copy; 2014 Mini World Alpha Labs, Inc. 保留所有权利。<br>
+        本站设计灵感源自早期内存扫描器、调试器及游戏引擎分发节点。<br>
+        <span style="color: #222222;">服务器时间: 2014-11-26 23:59:12 PST</span>
+    </div>
+
+</div>
+
+</body>
+</html>
